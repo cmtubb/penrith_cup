@@ -6,7 +6,7 @@ Results and series ranking points for the Penrith Cup canoe slalom series, publi
 
 ```
 index.html                  The results page (plain HTML/CSS/JS, no build step)
-convert_race.py             Converts a race's timing spreadsheet and start list into a race JSON file
+convert_race.py             Converts a race's SiWi XML (and timing spreadsheet) into a race JSON file
 do_ranking.py               Calculates ranking points and writes points.json
 2026_2027/
   series.json               The races in the season, with dates and results files
@@ -98,10 +98,11 @@ points = round_half_up(1000 − (rank − 1) × 1000 / N)
 
 ### Matching paddlers across races and classes
 
-Paddlers are matched on `firstname` and `surname`, ignoring upper/lower case and extra spaces, so a name must be spelled the same way in every race. `do_ranking.py` warns about pairs of names that are close enough to be spelling variants. The check uses edit distance < 4, with a substitution counting as 2. For example:
+Paddlers are matched on `firstname` and `surname`, ignoring upper/lower case and extra spaces, so a name must be spelled the same way in every race. `do_ranking.py` warns about pairs of names that are close enough to be spelling variants. The check uses edit distance < 4, with insertions, deletions and substitutions each counting as 1. For example:
 
 ```
 WARNING: possible duplicate names: 'Jonathan DORE' / 'Jonathon DORE'
+WARNING: possible duplicate names: 'Lara WILEY' / 'Lara WYLIE'
 ```
 
 If the two names are the same person, correct the spelling in the race JSON and re-run.
@@ -119,14 +120,25 @@ Use `--force` only when a correction to published results is intended.
 
 ## Adding a race
 
-1. Put the timing spreadsheet (`.xlsm`), the SiWi start list XML and the result PDFs in `2026_2027/raw_results/`, then convert them:
+1. Put the SiWi XML export, the timing spreadsheet (`.xlsm`, if there is one) and the result PDFs in `2026_2027/raw_results/`, then convert them.
+
+   If the XML export includes the results (as for PC3), it's all that's needed:
    ```
-   uv run convert_race.py 2026_2027/raw_results/Penrith_Cup_2_Results.xlsm \
-       2026_2027/raw_results/2026_penrith_cup2.xml 2026_2027/penrith_cup_race2.json \
+   uv run convert_race.py 2026_2027/raw_results/2026_Penrith_Series_No_3_by.xml \
+       2026_2027/penrith_cup_race3.json --race "Penrith Cup 3 - Whitewater"
+   ```
+   - Runs come from the XML's `<Results>` rows (`RaceId` `<class>_HT1_…` / `<class>_HT2_…`). Status `DNS` is DNS; `DNF` and `CAP` (capsize) are DNF.
+
+   If the XML is only a start list (as for PC2), give the timing spreadsheet with `--xlsm`:
+   ```
+   uv run convert_race.py 2026_2027/raw_results/2026_penrith_cup2.xml 2026_2027/penrith_cup_race2.json \
+       --xlsm 2026_2027/raw_results/Penrith_Cup_2_Results.xlsm \
        --race "Penrith Cup 2 - Whitewater" --add "K1W,99,Alex,Zarb,WSWC,"
    ```
    - The script reads the spreadsheet's "Raw Timing" and "Penalties" sheets, not the class sheets.
    - A run with no start time is DNS. A run with a start time but no finish time is DNF.
+
+   Either way:
    - It stops if a run's gate penalties don't add up to its penalty total, or if a bib has times but isn't on the start list. Add missing paddlers with `--add CLASS,BIB,FIRSTNAME,SURNAME,CLUB,CATEGORY` (the surname is converted to capitals); the category can be blank.
    - Compare the JSON with the result PDFs before going further.
 2. Set that race's `"results"` in `series.json` to the new file name.

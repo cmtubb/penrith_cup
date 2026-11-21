@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Convert a race's timing spreadsheet and SiWi start list XML into a race results JSON file."""
+"""Convert a race's SiWi XML export (and timing spreadsheet, if the XML has no results) into a race results JSON file."""
 
 import argparse
 import json
@@ -82,6 +82,47 @@ def read_runs(xlsm_path):
     return runs
 
 
+# SiWi run statuses: "" is a completed run, CAP is a capsize
+XML_STATUSES = {"": None, "DNS": "DNS", "DNF": "DNF", "CAP": "DNF"}
+
+
+def read_xml_runs(xml_path):
+    """Runs from the <Results> rows of a SiWi XML export, keyed by (class, bib, run number)."""
+    root = ET.parse(xml_path).getroot()
+    runs = {}
+    for r in root.findall(NS + "Results"):
+        # RaceId is e.g. C1M_HT1_21 (heat 1) or C1M_HT2_21 (heat 2); skip forerunners and unassigned rows
+        race_id = text(r, "RaceId").split("_")
+        if len(race_id) < 2 or race_id[0] not in CLASSES or race_id[1] not in ("HT1", "HT2"):
+            continue
+        key = (race_id[0], int(text(r, "Bib")), int(race_id[1][2]))
+        where = f"{key[0]} bib {key[1]} run {key[2]}"
+        status_code = text(r, "Status")
+        if status_code not in XML_STATUSES:
+            sys.exit(f"{where}: unknown status '{status_code}'")
+        status = XML_STATUSES[status_code]
+        pen = text(r, "Pen")
+
+        if status == "DNS":
+            run = {"status": "DNS"}
+        elif status == "DNF":
+            run = {"status": "DNF"}
+            if pen:
+                run["penalty"] = int(pen)
+        else:
+            gates = [int(g) for g in text(r, "Gates").split()]
+            if sum(gates) != int(pen):
+                sys.exit(f"{where}: gates add up to {sum(gates)}, but 'Pen' is {pen}")
+            time_ms = int(text(r, "Time"))
+            if time_ms + int(pen) * 1000 != int(text(r, "Total")):
+                sys.exit(f"{where}: Time {time_ms} + Pen {pen} doesn't match Total {text(r, 'Total')}")
+            run = {"time": round(time_ms / 1000, 2), "penalty": int(pen), "gates": gates}
+        runs[key] = run
+    if not runs:
+        sys.exit(f"{xml_path} has no results; give the timing spreadsheet with --xlsm")
+    return runs
+
+
 def best_total(entry):
     totals = [r["time"] + r["penalty"] for r in entry["runs"] if "status" not in r]
     return min(totals) if totals else float("inf")
@@ -89,10 +130,11 @@ def best_total(entry):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("xlsm", help="Timing spreadsheet with 'Raw Timing' and 'Penalties' sheets")
-    parser.add_argument("xml", help="SiWi XML export with the start list")
+    parser.add_argument("xml", help="SiWi XML export with the start list (and the results, if --xlsm isn't given)")
     parser.add_argument("output", help="Race results JSON file to write")
     parser.add_argument("--race", required=True, help='Race title, e.g. "Penrith Cup 2 - Whitewater"')
+    parser.add_argument("--xlsm", help="Timing spreadsheet with 'Raw Timing' and 'Penalties' sheets, "
+                                       "for when the XML has no results")
     parser.add_argument("--add", action="append", default=[], metavar="CLASS,BIB,FIRSTNAME,SURNAME,CLUB,CATEGORY",
                         help="A paddler missing from the start list (CATEGORY may be blank)")
     args = parser.parse_args()
@@ -103,7 +145,7 @@ def main():
         paddlers[(cls, int(bib))] = {"firstname": firstname, "surname": surname.upper(),
                                      "club": club, "age_category": category}
 
-    runs = read_runs(args.xlsm)
+    runs = read_runs(args.xlsm) if args.xlsm else read_xml_runs(args.xml)
     for cls, bib, _ in runs:
         if (cls, bib) not in paddlers:
             sys.exit(f"{cls} bib {bib} has timing but is not on the start list; add them with --add")

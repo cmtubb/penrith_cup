@@ -1,7 +1,8 @@
 {
   "races": [
     "PC1",
-    "PC2"
+    "PC2",
+    "PC3"
   ],
   "classes": {
     "C1M": [
@@ -10,9 +11,10 @@
         "surname": "BILLAUT",
         "points": {
           "PC1": 1000,
-          "PC2": 1000
+          "PC2": 1000,
+          "PC3": 714
         },
-        "total": 2000,
+        "total": 2714,
         "rank": 1
       },
       {
@@ -20,9 +22,10 @@
         "surname": "CASSERLEY",
         "points": {
           "PC1": 600,
-          "PC2": 800
+          "PC2": 800,
+          "PC3": 429
         },
-        "total": 1400,
+        "total": 1829,
         "rank": 2
       },
       {
@@ -30,10 +33,29 @@
         "surname": "EISENHAMMER",
         "points": {
           "PC1": 400,
-          "PC2": 600
+          "PC2": 600,
+          "PC3": 286
+        },
+        "total": 1286,
+        "rank": 3
+      },
+      {
+        "firstname": "Mark",
+        "surname": "CROSBEE",
+        "points": {
+          "PC3": 1000
         },
         "total": 1000,
-        "rank": 3
+        "rank": 4
+      },
+      {
+        "firstname": "Lachlan",
+        "surname": "BASSETT",
+        "points": {
+          "PC3": 857
+        },
+        "total": 857,
+        "rank": 5
       },
       {
         "firstname": "Timothy",
@@ -42,17 +64,27 @@
           "PC1": 800
         },
         "total": 800,
-        "rank": 4
+        "rank": 6
       },
       {
         "firstname": "Hugo",
         "surname": "GILES",
         "points": {
           "PC1": 200,
-          "PC2": 400
+          "PC2": 400,
+          "PC3": 143
         },
-        "total": 600,
-        "rank": 5
+        "total": 743,
+        "rank": 7
+      },
+      {
+        "firstname": "Timothy",
+        "surname": "WALKER",
+        "points": {
+          "PC3": 571
+        },
+        "total": 571,
+        "rank": 8
       }
     ],
     "C1W": [
@@ -61,10 +93,41 @@
         "surname": "CASSERLEY",
         "points": {
           "PC1": 1000,
-          "PC2": 800
+          "PC2": 800,
+          "PC3": 625
         },
-        "total": 1800,
+        "total": 2425,
         "rank": 1
+      },
+      {
+        "firstname": "Stella",
+        "surname": "DAVIES",
+        "points": {
+          "PC2": 600,
+          "PC3": 500
+        },
+        "total": 1100,
+        "rank": 2
+      },
+      {
+        "firstname": "Helena",
+        "surname": "DORE",
+        "points": {
+          "PC1": 429,
+          "PC2": 400,
+          "PC3": 250
+        },
+        "total": 1079,
+        "rank": 3
+      },
+      {
+        "firstname": "Noemie",
+        "surname": "FOX",
+        "points": {
+          "PC3": 1000
+        },
+        "total": 1000,
+        "rank": 4
       },
       {
         "firstname": "Ada",
@@ -73,26 +136,35 @@
           "PC2": 1000
         },
         "total": 1000,
-        "rank": 2
+        "rank": 4
       },
       {
         "firstname": "Lara",
-        "surname": "WILEY",
+        "surname": "WYLIE",
         "points": {
-          "PC1": 857
+          "PC1": 857,
+          "PC3": 125
         },
-        "total": 857,
-        "rank": 3
+        "total": 982,
+        "rank": 6
       },
       {
-        "firstname": "Helena",
-        "surname": "DORE",
+        "firstname": "Jessica",
+        "surname": "FOX",
         "points": {
-          "PC1": 429,
-          "PC2": 400
+          "PC3": 875
         },
-        "total": 829,
-        "rank": 4
+        "total": 875,
+        "rank": 7
+      },
+      {
+        "firstname": "Codie",
+        "surname": "DAVIDSON",
+        "points": {
+          "PC3": 750
+        },
+        "total": 750,
+        "rank": 8
       },
       {
         "firstname": "Alex",
@@ -101,16 +173,7 @@
           "PC1": 714
         },
         "total": 714,
-        "rank": 5
-      },
-      {
-        "firstname": "Stella",
-        "surname": "DAVIES",
-        "points": {
-          "PC2": 600
-        },
-        "total": 600,
-        "rank": 6
+        "rank": 9
       },
       {
         "firstname": "Maddy",
@@ -119,7 +182,16 @@
           "PC1": 571
         },
         "total": 571,
-        "rank": 7
+        "rank": 10
+      },
+      {
+        "firstname": "Georgie",
+        "surname": "O'CALLAGHAN",
+        "points": {
+          "PC3": 375
+        },
+        "total": 375,
+        "rank": 11
       },
       {
         "firstname": "Sophie",
@@ -128,7 +200,7 @@
           "PC1": 286
         },
         "total": 286,
-        "rank": 8
+        "rank": 12
       },
       {
         "firstname": "Dominique",
@@ -137,7 +209,7 @@
           "PC1": 143
         },
         "total": 143,
-        "rank": 9
+        "rank": 13
       }
     ],
     "K1M": [
@@ -146,9 +218,10 @@
         "surname": "BILLAUT",
         "points": {
           "PC1": 900,
-          "PC2": 800
+          "PC2": 800,
+          "PC3": 750
         },
-        "total": 1700,
+        "total": 2450,
         "rank": 1
       },
       {
@@ -156,57 +229,94 @@
         "surname": "TUBB",
         "points": {
           "PC1": 800,
-          "PC2": 600
+          "PC2": 600,
+          "PC3": 667
         },
-        "total": 1400,
+        "total": 2067,
         "rank": 2
-      },
-      {
-        "firstname": "William",
-        "surname": "CASSERLEY",
-        "points": {
-          "PC1": 700,
-          "PC2": 500
-        },
-        "total": 1200,
-        "rank": 3
       },
       {
         "firstname": "Timothy",
         "surname": "ANDERSON",
         "points": {
-          "PC1": 1000
+          "PC1": 1000,
+          "PC3": 1000
         },
-        "total": 1000,
-        "rank": 4
-      },
-      {
-        "firstname": "Oliver",
-        "surname": "EISENHAMMER",
-        "points": {
-          "PC1": 600,
-          "PC2": 400
-        },
-        "total": 1000,
-        "rank": 4
+        "total": 2000,
+        "rank": 3
       },
       {
         "firstname": "Benjamin",
         "surname": "POPE",
         "points": {
-          "PC2": 1000
+          "PC2": 1000,
+          "PC3": 917
         },
-        "total": 1000,
+        "total": 1917,
         "rank": 4
       },
       {
         "firstname": "Mark",
         "surname": "CROSBEE",
         "points": {
-          "PC2": 900
+          "PC2": 900,
+          "PC3": 833
         },
-        "total": 900,
+        "total": 1733,
+        "rank": 5
+      },
+      {
+        "firstname": "William",
+        "surname": "CASSERLEY",
+        "points": {
+          "PC1": 700,
+          "PC2": 500,
+          "PC3": 500
+        },
+        "total": 1700,
+        "rank": 6
+      },
+      {
+        "firstname": "Oliver",
+        "surname": "EISENHAMMER",
+        "points": {
+          "PC1": 600,
+          "PC2": 400,
+          "PC3": 417
+        },
+        "total": 1417,
         "rank": 7
+      },
+      {
+        "firstname": "Hugo",
+        "surname": "GILES",
+        "points": {
+          "PC1": 400,
+          "PC2": 200,
+          "PC3": 333
+        },
+        "total": 933,
+        "rank": 8
+      },
+      {
+        "firstname": "Kevin",
+        "surname": "SONGBERG",
+        "points": {
+          "PC2": 300,
+          "PC3": 583
+        },
+        "total": 883,
+        "rank": 9
+      },
+      {
+        "firstname": "Jye",
+        "surname": "DEAVES",
+        "points": {
+          "PC1": 500,
+          "PC3": 250
+        },
+        "total": 750,
+        "rank": 10
       },
       {
         "firstname": "Bradley",
@@ -215,44 +325,17 @@
           "PC2": 700
         },
         "total": 700,
-        "rank": 8
-      },
-      {
-        "firstname": "Hugo",
-        "surname": "GILES",
-        "points": {
-          "PC1": 400,
-          "PC2": 200
-        },
-        "total": 600,
-        "rank": 9
-      },
-      {
-        "firstname": "Jye",
-        "surname": "DEAVES",
-        "points": {
-          "PC1": 500
-        },
-        "total": 500,
-        "rank": 10
+        "rank": 11
       },
       {
         "firstname": "Steven",
         "surname": "MOLINO",
         "points": {
-          "PC1": 300
+          "PC1": 300,
+          "PC3": 83
         },
-        "total": 300,
-        "rank": 11
-      },
-      {
-        "firstname": "Kevin",
-        "surname": "SONGBERG",
-        "points": {
-          "PC2": 300
-        },
-        "total": 300,
-        "rank": 11
+        "total": 383,
+        "rank": 12
       },
       {
         "firstname": "Jonathon",
@@ -264,13 +347,22 @@
         "rank": 13
       },
       {
+        "firstname": "Warwick",
+        "surname": "CHATE",
+        "points": {
+          "PC3": 167
+        },
+        "total": 167,
+        "rank": 14
+      },
+      {
         "firstname": "Luca",
         "surname": "HERBERT-RICE",
         "points": {
           "PC1": 100
         },
         "total": 100,
-        "rank": 14
+        "rank": 15
       },
       {
         "firstname": "Joel",
@@ -279,7 +371,7 @@
           "PC2": 100
         },
         "total": 100,
-        "rank": 14
+        "rank": 15
       }
     ],
     "K1W": [
@@ -288,9 +380,10 @@
         "surname": "CASSERLEY",
         "points": {
           "PC1": 1000,
-          "PC2": 750
+          "PC2": 750,
+          "PC3": 500
         },
-        "total": 1750,
+        "total": 2250,
         "rank": 1
       },
       {
@@ -314,14 +407,45 @@
         "rank": 3
       },
       {
+        "firstname": "Lara",
+        "surname": "WYLIE",
+        "points": {
+          "PC1": 923,
+          "PC3": 400
+        },
+        "total": 1323,
+        "rank": 4
+      },
+      {
         "firstname": "Sophie",
         "surname": "LENNIE",
         "points": {
           "PC1": 538,
-          "PC2": 500
+          "PC2": 500,
+          "PC3": 200
         },
-        "total": 1038,
-        "rank": 4
+        "total": 1238,
+        "rank": 5
+      },
+      {
+        "firstname": "Helena",
+        "surname": "DORE",
+        "points": {
+          "PC1": 615,
+          "PC2": 250,
+          "PC3": 300
+        },
+        "total": 1165,
+        "rank": 6
+      },
+      {
+        "firstname": "Jessica",
+        "surname": "FOX",
+        "points": {
+          "PC3": 1000
+        },
+        "total": 1000,
+        "rank": 7
       },
       {
         "firstname": "Ada",
@@ -330,26 +454,44 @@
           "PC2": 1000
         },
         "total": 1000,
-        "rank": 5
-      },
-      {
-        "firstname": "Lara",
-        "surname": "WILEY",
-        "points": {
-          "PC1": 923
-        },
-        "total": 923,
-        "rank": 6
-      },
-      {
-        "firstname": "Helena",
-        "surname": "DORE",
-        "points": {
-          "PC1": 615,
-          "PC2": 250
-        },
-        "total": 865,
         "rank": 7
+      },
+      {
+        "firstname": "Stella",
+        "surname": "DAVIES",
+        "points": {
+          "PC2": 375,
+          "PC3": 600
+        },
+        "total": 975,
+        "rank": 9
+      },
+      {
+        "firstname": "Noemie",
+        "surname": "FOX",
+        "points": {
+          "PC3": 900
+        },
+        "total": 900,
+        "rank": 10
+      },
+      {
+        "firstname": "Georgie",
+        "surname": "O'CALLAGHAN",
+        "points": {
+          "PC3": 800
+        },
+        "total": 800,
+        "rank": 11
+      },
+      {
+        "firstname": "Codie",
+        "surname": "DAVIDSON",
+        "points": {
+          "PC3": 700
+        },
+        "total": 700,
+        "rank": 12
       },
       {
         "firstname": "Maddy",
@@ -358,16 +500,17 @@
           "PC1": 692
         },
         "total": 692,
-        "rank": 8
+        "rank": 13
       },
       {
         "firstname": "Dominique",
         "surname": "CALLAGHAN",
         "points": {
-          "PC1": 462
+          "PC1": 462,
+          "PC3": 100
         },
-        "total": 462,
-        "rank": 9
+        "total": 562,
+        "rank": 14
       },
       {
         "firstname": "Tracey",
@@ -376,16 +519,7 @@
           "PC1": 385
         },
         "total": 385,
-        "rank": 10
-      },
-      {
-        "firstname": "Stella",
-        "surname": "DAVIES",
-        "points": {
-          "PC2": 375
-        },
-        "total": 375,
-        "rank": 11
+        "rank": 15
       },
       {
         "firstname": "Eileen",
@@ -394,7 +528,7 @@
           "PC1": 308
         },
         "total": 308,
-        "rank": 12
+        "rank": 16
       },
       {
         "firstname": "Lauren",
@@ -403,16 +537,16 @@
           "PC1": 231
         },
         "total": 231,
-        "rank": 13
+        "rank": 17
       },
       {
         "firstname": "Jen",
-        "surname": "WILEY",
+        "surname": "WYLIE",
         "points": {
           "PC1": 154
         },
         "total": 154,
-        "rank": 14
+        "rank": 18
       },
       {
         "firstname": "Lilly",
@@ -421,7 +555,7 @@
           "PC2": 125
         },
         "total": 125,
-        "rank": 15
+        "rank": 19
       },
       {
         "firstname": "Olivia",
@@ -430,7 +564,7 @@
           "PC1": 77
         },
         "total": 77,
-        "rank": 16
+        "rank": 20
       }
     ]
   },
@@ -440,78 +574,106 @@
         "firstname": "Tom",
         "surname": "BILLAUT",
         "classes": {
-          "C1M": 2000,
-          "K1M": 1700
+          "C1M": 2714,
+          "K1M": 2450
         },
-        "total": 1850,
+        "total": 2582,
         "rank": 1
       },
       {
         "firstname": "William",
         "surname": "CASSERLEY",
         "classes": {
-          "C1M": 1400,
-          "K1M": 1200
+          "C1M": 1829,
+          "K1M": 1700
         },
-        "total": 1300,
+        "total": 1765,
         "rank": 2
-      },
-      {
-        "firstname": "Oliver",
-        "surname": "EISENHAMMER",
-        "classes": {
-          "C1M": 1000,
-          "K1M": 1000
-        },
-        "total": 1000,
-        "rank": 3
       },
       {
         "firstname": "Timothy",
         "surname": "ANDERSON",
         "classes": {
           "C1M": 800,
-          "K1M": 1000
+          "K1M": 2000
         },
-        "total": 900,
+        "total": 1400,
+        "rank": 3
+      },
+      {
+        "firstname": "Mark",
+        "surname": "CROSBEE",
+        "classes": {
+          "C1M": 1000,
+          "K1M": 1733
+        },
+        "total": 1367,
         "rank": 4
+      },
+      {
+        "firstname": "Oliver",
+        "surname": "EISENHAMMER",
+        "classes": {
+          "C1M": 1286,
+          "K1M": 1417
+        },
+        "total": 1352,
+        "rank": 5
       },
       {
         "firstname": "Chris",
         "surname": "TUBB",
         "classes": {
-          "K1M": 1400
+          "K1M": 2067
         },
-        "total": 700,
-        "rank": 5
-      },
-      {
-        "firstname": "Hugo",
-        "surname": "GILES",
-        "classes": {
-          "C1M": 600,
-          "K1M": 600
-        },
-        "total": 600,
+        "total": 1034,
         "rank": 6
       },
       {
         "firstname": "Benjamin",
         "surname": "POPE",
         "classes": {
-          "K1M": 1000
+          "K1M": 1917
         },
-        "total": 500,
+        "total": 959,
         "rank": 7
       },
       {
-        "firstname": "Mark",
-        "surname": "CROSBEE",
+        "firstname": "Hugo",
+        "surname": "GILES",
         "classes": {
-          "K1M": 900
+          "C1M": 743,
+          "K1M": 933
         },
-        "total": 450,
+        "total": 838,
         "rank": 8
+      },
+      {
+        "firstname": "Kevin",
+        "surname": "SONGBERG",
+        "classes": {
+          "K1M": 883
+        },
+        "total": 442,
+        "rank": 9
+      },
+      {
+        "firstname": "Lachlan",
+        "surname": "BASSETT",
+        "classes": {
+          "C1M": 857
+        },
+        "total": 429,
+        "rank": 10
+      },
+      {
+        "firstname": "Jye",
+        "surname": "DEAVES",
+        "classes": {
+          "K1M": 750
+        },
+        "total": 375,
+        "rank": 11
       },
       {
         "firstname": "Bradley",
@@ -520,34 +682,25 @@
           "K1M": 700
         },
         "total": 350,
-        "rank": 9
+        "rank": 12
       },
       {
-        "firstname": "Jye",
-        "surname": "DEAVES",
+        "firstname": "Timothy",
+        "surname": "WALKER",
         "classes": {
-          "K1M": 500
+          "C1M": 571
         },
-        "total": 250,
-        "rank": 10
+        "total": 286,
+        "rank": 13
       },
       {
         "firstname": "Steven",
         "surname": "MOLINO",
         "classes": {
-          "K1M": 300
+          "K1M": 383
         },
-        "total": 150,
-        "rank": 11
-      },
-      {
-        "firstname": "Kevin",
-        "surname": "SONGBERG",
-        "classes": {
-          "K1M": 300
-        },
-        "total": 150,
-        "rank": 11
+        "total": 192,
+        "rank": 14
       },
       {
         "firstname": "Jonathon",
@@ -556,7 +709,16 @@
           "K1M": 200
         },
         "total": 100,
-        "rank": 13
+        "rank": 15
+      },
+      {
+        "firstname": "Warwick",
+        "surname": "CHATE",
+        "classes": {
+          "K1M": 167
+        },
+        "total": 84,
+        "rank": 16
       },
       {
         "firstname": "Luca",
@@ -565,7 +727,7 @@
           "K1M": 100
         },
         "total": 50,
-        "rank": 14
+        "rank": 17
       },
       {
         "firstname": "Joel",
@@ -574,7 +736,7 @@
           "K1M": 100
         },
         "total": 50,
-        "rank": 14
+        "rank": 17
       }
     ],
     "Women": [
@@ -582,11 +744,31 @@
         "firstname": "Lucy",
         "surname": "CASSERLEY",
         "classes": {
-          "C1W": 1800,
-          "K1W": 1750
+          "C1W": 2425,
+          "K1W": 2250
         },
-        "total": 1775,
+        "total": 2338,
         "rank": 1
+      },
+      {
+        "firstname": "Lara",
+        "surname": "WYLIE",
+        "classes": {
+          "C1W": 982,
+          "K1W": 1323
+        },
+        "total": 1153,
+        "rank": 2
+      },
+      {
+        "firstname": "Helena",
+        "surname": "DORE",
+        "classes": {
+          "C1W": 1079,
+          "K1W": 1165
+        },
+        "total": 1122,
+        "rank": 3
       },
       {
         "firstname": "Alex",
@@ -596,7 +778,17 @@
           "K1W": 1394
         },
         "total": 1054,
-        "rank": 2
+        "rank": 4
+      },
+      {
+        "firstname": "Stella",
+        "surname": "DAVIES",
+        "classes": {
+          "C1W": 1100,
+          "K1W": 975
+        },
+        "total": 1038,
+        "rank": 5
       },
       {
         "firstname": "Ada",
@@ -606,17 +798,27 @@
           "K1W": 1000
         },
         "total": 1000,
-        "rank": 3
+        "rank": 6
       },
       {
-        "firstname": "Lara",
-        "surname": "WILEY",
+        "firstname": "Noemie",
+        "surname": "FOX",
         "classes": {
-          "C1W": 857,
-          "K1W": 923
+          "C1W": 1000,
+          "K1W": 900
         },
-        "total": 890,
-        "rank": 4
+        "total": 950,
+        "rank": 7
+      },
+      {
+        "firstname": "Jessica",
+        "surname": "FOX",
+        "classes": {
+          "C1W": 875,
+          "K1W": 1000
+        },
+        "total": 938,
+        "rank": 8
       },
       {
         "firstname": "Georgia",
@@ -625,27 +827,27 @@
           "K1W": 1721
         },
         "total": 861,
-        "rank": 5
-      },
-      {
-        "firstname": "Helena",
-        "surname": "DORE",
-        "classes": {
-          "C1W": 829,
-          "K1W": 865
-        },
-        "total": 847,
-        "rank": 6
+        "rank": 9
       },
       {
         "firstname": "Sophie",
         "surname": "LENNIE",
         "classes": {
           "C1W": 286,
-          "K1W": 1038
+          "K1W": 1238
         },
-        "total": 662,
-        "rank": 7
+        "total": 762,
+        "rank": 10
+      },
+      {
+        "firstname": "Codie",
+        "surname": "DAVIDSON",
+        "classes": {
+          "C1W": 750,
+          "K1W": 700
+        },
+        "total": 725,
+        "rank": 11
       },
       {
         "firstname": "Maddy",
@@ -655,27 +857,27 @@
           "K1W": 692
         },
         "total": 632,
-        "rank": 8
+        "rank": 12
       },
       {
-        "firstname": "Stella",
-        "surname": "DAVIES",
+        "firstname": "Georgie",
+        "surname": "O'CALLAGHAN",
         "classes": {
-          "C1W": 600,
-          "K1W": 375
+          "C1W": 375,
+          "K1W": 800
         },
-        "total": 488,
-        "rank": 9
+        "total": 588,
+        "rank": 13
       },
       {
         "firstname": "Dominique",
         "surname": "CALLAGHAN",
         "classes": {
           "C1W": 143,
-          "K1W": 462
+          "K1W": 562
         },
-        "total": 303,
-        "rank": 10
+        "total": 353,
+        "rank": 14
       },
       {
         "firstname": "Tracey",
@@ -684,7 +886,7 @@
           "K1W": 385
         },
         "total": 193,
-        "rank": 11
+        "rank": 15
       },
       {
         "firstname": "Eileen",
@@ -693,7 +895,7 @@
           "K1W": 308
         },
         "total": 154,
-        "rank": 12
+        "rank": 16
       },
       {
         "firstname": "Lauren",
@@ -702,16 +904,16 @@
           "K1W": 231
         },
         "total": 116,
-        "rank": 13
+        "rank": 17
       },
       {
         "firstname": "Jen",
-        "surname": "WILEY",
+        "surname": "WYLIE",
         "classes": {
           "K1W": 154
         },
         "total": 77,
-        "rank": 14
+        "rank": 18
       },
       {
         "firstname": "Lilly",
@@ -720,7 +922,7 @@
           "K1W": 125
         },
         "total": 63,
-        "rank": 15
+        "rank": 19
       },
       {
         "firstname": "Olivia",
@@ -729,7 +931,7 @@
           "K1W": 77
         },
         "total": 39,
-        "rank": 16
+        "rank": 20
       }
     ]
   }

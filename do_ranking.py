@@ -70,7 +70,7 @@ def min_edit_distance(a, b):
     for i in range(1, len(a) + 1):
         cur = [i] + [0] * len(b)
         for j in range(1, len(b) + 1):
-            cur[j] = min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (2 if a[i - 1] != b[j - 1] else 0))
+            cur[j] = min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (1 if a[i - 1] != b[j - 1] else 0))
         prev = cur
     return prev[-1]
 
