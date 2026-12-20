@@ -28,6 +28,8 @@ def read_start_list(xml_path):
     paddlers = {}
     for p in root.findall(NS + "Participants"):
         cls = text(p, "ClassId")
+        if cls not in CLASSES:
+            continue  # e.g. forerunners (FR), who have no age category
         code = text(p, "CatId").removeprefix(cls)
         if code not in CATEGORY_CODES:
             sys.exit(f"Unknown age category code '{text(p, 'CatId')}'")

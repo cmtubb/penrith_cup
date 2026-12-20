@@ -5,7 +5,7 @@
     {"id": "PC1", "name": "Penrith Cup 1", "date": "2026-09-26", "results": "penrith_cup_race1.json"},
     {"id": "PC2", "name": "Penrith Cup 2", "date": "2026-10-17", "results": "penrith_cup_race2.json"},
     {"id": "PC3", "name": "Penrith Cup 3", "date": "2026-11-21", "results": "penrith_cup_race3.json"},
-    {"id": "PC4", "name": "Penrith Cup 4", "date": "2026-12-20", "results": null},
+    {"id": "PC4", "name": "Penrith Cup 4", "date": "2026-12-20", "results": "penrith_cup_race4.json"},
     {"id": "PC5", "name": "Penrith Cup 5", "date": "2027-03-14", "results": null},
     {"id": "PC6", "name": "Penrith Cup 6", "date": "2027-04-11", "results": null},
     {"id": "PC7", "name": "Penrith Cup 7", "date": "2027-05-08", "results": null},
